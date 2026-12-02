@@ -71,7 +71,7 @@ Estudiante de **Diseño y Desarrollo de Simuladores y Videojuegos** en **TECSUP*
     <td align="center" width="33%" valign="top">
       <a href="https://hatchimba.itch.io/ecos-digitales"><img src="https://img.itch.zone/aW1nLzMyNDExNzc4LnBuZw==/315x250%23c/vVCAIv.png" width="100%"/></a>
       <br/><b>Ecos Digitales</b><br/>
-      <sub>Juego de puzzle</sub>
+      <sub>Juego educativo: la nutria Nico enseña a prevenir riesgos digitales</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://dreamotter-games.itch.io/houseland"><img src="https://img.itch.zone/aW1nLzIzODY3MjU0LnBuZw==/315x250%23c/WnDhKY.png" width="100%"/></a>
