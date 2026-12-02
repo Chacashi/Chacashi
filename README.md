@@ -136,9 +136,6 @@ Estudiante de **Diseño y Desarrollo de Simuladores y Videojuegos** en **TECSUP*
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Chacashi&theme=tokyonight"/>
 
 <img src="https://streak-stats.demolab.com?user=Chacashi&theme=tokyonight&hide_border=true&locale=es"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chacashi&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
