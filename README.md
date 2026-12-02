@@ -46,17 +46,63 @@ Estudiante de **Diseño y Desarrollo de Simuladores y Videojuegos** en **TECSUP*
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="33%" valign="top">
+      <a href="https://hatchimba.itch.io/yawarpampa"><img src="https://img.itch.zone/aW1nLzMzMTU0MTYyLnBuZw==/315x250%23c/PzLKdS.png" width="100%"/></a>
+      <br/><b>Yawarpampa</b><br/>
+      <sub>Cartas entre Incas y Chancas con partidas en línea asíncronas</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://hatchimba.itch.io/alien"><img src="https://img.itch.zone/aW1nLzMyNDU1OTc4LnBuZw==/315x250%23c/Nje6b%2F.png" width="100%"/></a>
+      <br/><b>Alien Farms</b><br/>
+      <sub>Party game 1v1: salva a los animales de una granja invadida · <a href="https://github.com/Chacashi/Alien-Farms">código</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://hatchimba.itch.io/silensemia"><img src="https://img.itch.zone/aW1nLzMzMTU1NzY5LnBuZw==/315x250%23c/m1Xots.png" width="100%"/></a>
+      <br/><b>Silensemia</b><br/>
+      <sub>Terror y suspenso: equilibra tu edad y reúne tu retrato</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://vjcr.itch.io/masked-sight"><img src="https://img.itch.zone/aW1nLzI4NDc5ODM5LnBuZw==/315x250%23c/Ks96wk.png" width="100%"/></a>
+      <br/><b>Masked Sight</b><br/>
+      <sub>Plataformas 2D: una máscara revela caminos entre dimensiones · <a href="https://github.com/Chacashi/Masked-Sight">código</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://hatchimba.itch.io/ecos-digitales"><img src="https://img.itch.zone/aW1nLzMyNDExNzc4LnBuZw==/315x250%23c/vVCAIv.png" width="100%"/></a>
+      <br/><b>Ecos Digitales</b><br/>
+      <sub>Juego de puzzle</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://dreamotter-games.itch.io/houseland"><img src="https://img.itch.zone/aW1nLzIzODY3MjU0LnBuZw==/315x250%23c/WnDhKY.png" width="100%"/></a>
+      <br/><b>HouseLand</b><br/>
+      <sub>“La casa te espera…” · con DreamOtter Games</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://dreamotter-games.itch.io/a-taste-of-memories"><img src="https://img.itch.zone/aW1nLzI5MTc0NzA1LnBuZw==/315x250%23c/duKwc0.png" width="100%"/></a>
+      <br/><b>A Taste of Memories</b><br/>
+      <sub>Reconstruye tus recuerdos a través de la comida · con DreamOtter Games</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://hatchimba.itch.io/dogs-rescue"><img src="https://img.itch.zone/aW1nLzMzMTUzNzExLnBuZw==/315x250%23c/KmtPqG.png" width="100%"/></a>
+      <br/><b>Dogs Rescue</b><br/>
+      <sub>Esquiva los autos y lleva a los perritos a un lugar seguro</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
       <a href="https://hatchimba.itch.io/sumaq-llaqta"><img src="https://img.itch.zone/aW1nLzI4OTYwNDY1LnBuZw==/315x250%23c/y6cEOG.png" width="100%"/></a>
       <br/><b>Sumaq Llaqta</b><br/>
       <sub>RPG 2D de aventura para mobile</sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
       <a href="https://hatchimba.itch.io/el-ultimo-golpe"><img src="https://img.itch.zone/aW1nLzIyMDI4NjUxLnBuZw==/315x250%23c/oXYXiR.png" width="100%"/></a>
       <br/><b>El Último Golpe</b><br/>
-      <sub>Shooter 3D en primera persona: el asalto a un banco. Mecánicas en C# y modelado en 3ds Max</sub>
+      <sub>Shooter 3D en primera persona: el asalto a un banco</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" valign="top">
       <a href="https://hatchimba.itch.io/misionrestaurante"><img src="https://img.itch.zone/aW1nLzE2NzU4NTU2LnBuZw==/315x250%23c/EW6V%2Ft.png" width="100%"/></a>
       <br/><b>Misión Restaurante</b><br/>
       <sub>Proyecto final de Programación · <a href="https://github.com/Chacashi/Mision-Restaurante">código</a></sub>
